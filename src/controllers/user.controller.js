@@ -14,8 +14,8 @@ class UserController {
       httpOnly: true,
       secure: true,
       sameSite: "strict",
-      maxAge: 10 * 1000, // 10,000 ms
-      //  maxAge: 1 * 60 * 60 * 10,
+      // maxAge: 10 * 1000, // 10,000 ms
+      maxAge: 1 * 60 * 60 * 10, // 1hr
     });
 
     res.cookie("refreshToken", refreshToken, {
