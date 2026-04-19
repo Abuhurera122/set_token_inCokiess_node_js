@@ -19,4 +19,8 @@ const getAccessTokenFromCookies = (req) => {
   return req.cookies.accessToken; // cookie name must match your set-cookie
 };
 
-module.exports= {generateAccessToken, generateRefreshToken, getAccessTokenFromCookies}
+module.exports = {
+  generateAccessToken,
+  generateRefreshToken,
+  getAccessTokenFromCookies,
+};
